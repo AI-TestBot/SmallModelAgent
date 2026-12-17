@@ -1,0 +1,18 @@
+task_id: "attendance_payroll_audit_s2l_low"
+data_path: "data/attendance_payroll_audit_s2l_low.json"
+task_dir: "tasks/attendance_payroll_audit_s2l"
+model_name: "gemma-4-26b-a4b"
+prompt_name: "default"
+
+max_examples: 10
+n_responses: 1
+agent_batch_size: 8
+eval_batch_size: 16
+resume: true
+
+is_agentic: true
+use_docker: true
+server_image: "attendance_payroll_audit_s2l:latest"
+max_time: 600
+
+eval_lm: "gemini-3-flash-preview"

@@ -1,0 +1,99 @@
+services:
+  webtest:
+    image: webtest:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  # webgen:
+  #   image: webgen:latest
+  #   build:
+  #     context: .
+  #     dockerfile: tasks/webgen/Dockerfile
+  #     args:
+  #       USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  # replicatorbench:
+  #   image: replicatorbench:latest
+  #   build:
+  #     context: .
+  #     dockerfile: tasks/replicatorbench/Dockerfile
+  #     args:
+  #       USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  refactorbench:
+    image: refactorbench:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  webarena:
+    image: webarena:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  docbench:
+    image: docbench:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  browsecomplongcontext:
+    image: browsecomplongcontext:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  machine_operating_s2l:
+    image: machine_operating_s2l:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile.loca
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  woocommerce_stock_alert_s2l:
+    image: woocommerce_stock_alert_s2l:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile.loca
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  # ab_testing_s2l:
+  #   image: ab_testing_s2l:latest
+  #   build:
+  #     context: .
+  #     dockerfile: tasks/Dockerfile.loca
+  #     args:
+  #       USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  budget_approval_s2l:
+    image: budget_approval_s2l:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile.loca
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  attendance_payroll_audit_s2l:
+    image: attendance_payroll_audit_s2l:latest
+    build:
+      context: .
+      dockerfile: tasks/Dockerfile
+      args:
+        USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  # expense_reconciliation_s2l:
+  #   image: expense_reconciliation_s2l:latest
+  #   build:
+  #     context: .
+  #     dockerfile: tasks/Dockerfile
+  #     args:
+  #       USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}
+  tau2_airline:
+      image: tau2_airline:latest
+      build:
+        context: .
+        dockerfile: tasks/Dockerfile
+        args:
+          USER_UID: ${UID:?USER_UID not set — run with UID=$(id -u) docker compose build}

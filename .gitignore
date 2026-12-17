@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+uv.lock
+
+# Project-specific ignores
+data/
+results
+results/
+analysis_results/
+analysis_outputs/
+.env
+.vertex-ai.json
+*.ipynb
+*.html
+
+.claude/
+.vscode/
+wandb/
+
+workspace/
+experiments/
+generated/
+docs/dep/
+scripts/
+figures/
+plots/
+.roar/
+configs/
